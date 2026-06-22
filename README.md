@@ -1,1 +1,1 @@
-# panel-scan
+# panel_scan.html
